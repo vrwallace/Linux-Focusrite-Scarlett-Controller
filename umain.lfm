@@ -1,0 +1,9 @@
+object MainForm: TMainForm
+  Left = 300
+  Height = 560
+  Top = 200
+  Width = 750
+  Caption = 'Scarlett Solo Controller'
+  Position = poScreenCenter
+  LCLVersion = '3.0.0.0'
+end
